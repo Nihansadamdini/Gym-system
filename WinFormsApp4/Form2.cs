@@ -9,6 +9,8 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Microsoft.Data.Sqlite;
+using System.Text.RegularExpressions;
+
 
 namespace WinFormsApp4
 {
@@ -80,10 +82,9 @@ namespace WinFormsApp4
 
         private void button3_Click_1(object sender, EventArgs e)
         {
-         
             string username = txtUsername.Text;
             string password = txtPassword.Text;
-            string role = cmbRole.SelectedItem?.ToString(); // e.g., "Receptionist" or "Coach"
+            string role = cmbRole.SelectedItem?.ToString(); // "Receptionist" or "Coach"
 
             if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password) || string.IsNullOrEmpty(role))
             {
@@ -91,7 +92,17 @@ namespace WinFormsApp4
                 return;
             }
 
-            // Call your DatabaseHelper to insert data
+            
+            // Minimum 6 characters, at least 1 letter and 1 number
+            string passwordPattern = @"^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$";
+
+            if (!Regex.IsMatch(password, passwordPattern))
+            {
+                MessageBox.Show("Password must be at least 6 characters and include letters and numbers!");
+                return;
+            }
+
+            // Call DatabaseHelper
             bool success = DatabaseHelper.AddUser(username, password, role);
 
             if (success)
@@ -104,8 +115,9 @@ namespace WinFormsApp4
             {
                 MessageBox.Show("Error: Username might already exist.");
             }
+
         }
-        
+
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
 
@@ -130,6 +142,16 @@ namespace WinFormsApp4
         }
 
         private void txtUsername_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click_1(object sender, EventArgs e)
         {
 
         }

@@ -45,5 +45,17 @@ namespace WinFormsApp4
             // 3. Close this Admin Form
             this.Close();
         }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            // 1. Create an instance of your Login Form
+            Form7 loginForm = new Form7();
+
+            // 2. Show the Login Form
+            loginForm.Show();
+
+            // 3. Close this Admin Form
+            this.Close();
+        }
     }
 }

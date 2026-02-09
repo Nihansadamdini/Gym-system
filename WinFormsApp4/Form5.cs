@@ -21,10 +21,10 @@ namespace WinFormsApp4
         }
         private void button1_Click(object sender, EventArgs e)
         {
-            // 1. Create an instance of your Login Form (Form2)
+            
             Form2 loginForm = new Form2();
 
-            // 2. Show the Login Form
+            
             loginForm.Show();
 
             // 3. Close or Hide the current Admin Form 
@@ -46,7 +46,7 @@ namespace WinFormsApp4
                 double perDay = GetPerDaySalary(role);
                 double total = perDay * days;
 
-                // Database එකට Save කිරීම
+                // Database Save
                 bool success = DatabaseHelper.SaveSalaryReceipt(name, role, days, perDay, total, DateTime.Now.ToString("yyyy-MM-dd"));
 
                 if (success)
@@ -96,19 +96,19 @@ namespace WinFormsApp4
 
                     doc.Close();
                 }
-                MessageBox.Show("PDF එක සාර්ථකව සැකසුවා!");
+                MessageBox.Show("PDF Succesfully create");
                 System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(filePath) { UseShellExecute = true });
             }
             catch (Exception ex)
             {
                 MessageBox.Show("PDF Error: " + ex.Message);
-            
-        }
+
             }
+        }
 
 
 
-    private void textBox1_TextChanged(object sender, EventArgs e)
+        private void textBox1_TextChanged(object sender, EventArgs e)
         {
 
         }
@@ -129,6 +129,11 @@ namespace WinFormsApp4
         }
 
         private void textBox1_TextChanged_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form5_Load(object sender, EventArgs e)
         {
 
         }

@@ -14,14 +14,13 @@ namespace WinFormsApp4
 {
     partial class Form1
     {
-        /// <summary>
+       
         ///  Required designer variable.
-        /// </summary>
+       
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
         ///  Clean up any resources being used.
-        /// </summary>
+        
         /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
@@ -111,6 +110,7 @@ namespace WinFormsApp4
             txtPass.Name = "txtPass";
             txtPass.Size = new Size(329, 34);
             txtPass.TabIndex = 3;
+            txtPass.UseSystemPasswordChar = true;
             txtPass.TextChanged += textBox2_TextChanged;
             // 
             // label3

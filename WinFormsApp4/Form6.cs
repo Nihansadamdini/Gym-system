@@ -86,6 +86,18 @@ namespace WinFormsApp4
         {
 
         }
+
+        private void button3_Click_1(object sender, EventArgs e)
+        {
+            // 1. Create an instance of your Login Form (Form2)
+            Form3 loginForm = new Form3();
+
+            // 2. Show the Login Form
+            loginForm.Show();
+
+            // 3. Close or Hide the current Admin Form 
+            this.Close();
+        }
     }
 }
 

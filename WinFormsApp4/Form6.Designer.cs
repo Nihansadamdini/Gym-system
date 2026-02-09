@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            label5 = new Label();
             button3 = new Button();
+            label5 = new Label();
             dataGridView1 = new DataGridView();
             txtGender = new TextBox();
             txtPhone = new TextBox();
@@ -49,8 +49,8 @@
             // panel1
             // 
             panel1.BackColor = Color.MistyRose;
-            panel1.Controls.Add(label5);
             panel1.Controls.Add(button3);
+            panel1.Controls.Add(label5);
             panel1.Controls.Add(dataGridView1);
             panel1.Controls.Add(txtGender);
             panel1.Controls.Add(txtPhone);
@@ -68,35 +68,35 @@
             panel1.TabIndex = 0;
             panel1.Paint += panel1_Paint;
             // 
+            // button3
+            // 
+            button3.BackColor = Color.MediumVioletRed;
+            button3.Location = new Point(697, 376);
+            button3.Name = "button3";
+            button3.Size = new Size(94, 48);
+            button3.TabIndex = 13;
+            button3.Text = "Back";
+            button3.UseVisualStyleBackColor = false;
+            button3.Click += button3_Click_1;
+            // 
             // label5
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI Semibold", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(256, 37);
+            label5.Location = new Point(304, 40);
             label5.Name = "label5";
-            label5.Size = new Size(364, 31);
+            label5.Size = new Size(189, 31);
             label5.TabIndex = 12;
-            label5.Text = "TREADMILL PLUS CROSSTRAINER";
+            label5.Text = "Members Details";
             label5.Click += label5_Click;
-            // 
-            // button3
-            // 
-            button3.BackColor = Color.Fuchsia;
-            button3.Location = new Point(651, 377);
-            button3.Name = "button3";
-            button3.Size = new Size(136, 41);
-            button3.TabIndex = 11;
-            button3.Text = "LOGOUT";
-            button3.UseVisualStyleBackColor = false;
-            button3.Click += button3_Click;
             // 
             // dataGridView1
             // 
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(119, 333);
+            dataGridView1.Location = new Point(43, 333);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(431, 117);
+            dataGridView1.Size = new Size(602, 117);
             dataGridView1.TabIndex = 10;
             // 
             // txtGender
@@ -168,7 +168,7 @@
             // button2
             // 
             button2.BackColor = Color.FromArgb(255, 192, 255);
-            button2.Location = new Point(667, 305);
+            button2.Location = new Point(697, 311);
             button2.Name = "button2";
             button2.Size = new Size(94, 29);
             button2.TabIndex = 1;
@@ -179,7 +179,7 @@
             // button1
             // 
             button1.BackColor = Color.FromArgb(255, 192, 255);
-            button1.Location = new Point(667, 246);
+            button1.Location = new Point(697, 253);
             button1.Name = "button1";
             button1.Size = new Size(94, 29);
             button1.TabIndex = 0;
@@ -193,6 +193,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(880, 538);
             Controls.Add(panel1);
+            FormBorderStyle = FormBorderStyle.None;
             Name = "Form6";
             Text = "Form6";
             Load += Form6_Load;
@@ -216,7 +217,7 @@
         private Button button2;
         private Button button1;
         private DataGridView dataGridView1;
-        private Button button3;
         private Label label5;
+        private Button button3;
     }
 }

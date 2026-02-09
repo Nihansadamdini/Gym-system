@@ -8,6 +8,9 @@ namespace WinFormsApp4
             DatabaseHelper.InitializeDatabase();
         }
 
+        bool isPasswordVisible = false;
+
+
         private void label2_Click(object sender, EventArgs e)
         {
 
@@ -57,7 +60,8 @@ namespace WinFormsApp4
                 MessageBox.Show("Invalid Username or Password");
             }
         }
-   
+
+
         private void Form1_Load(object sender, EventArgs e)
         {
 
@@ -67,5 +71,8 @@ namespace WinFormsApp4
         {
 
         }
+
+    
+        }
     }
-}
+

@@ -77,3 +77,5 @@ C:\Users\Nihansa\Desktop\assigment1\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-w
 C:\Users\Nihansa\Desktop\assigment1\WinFormsApp4\WinFormsApp4\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
 C:\Users\Nihansa\Desktop\assigment1\WinFormsApp4\WinFormsApp4\bin\Debug\net8.0-windows\itextsharp.dll
 C:\Users\Nihansa\Desktop\assigment1\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\WinFormsApp4.Form6.resources
+C:\Users\Nihansa\Desktop\assigment1\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\WinFormsApp4.sourcelink.json
+C:\Users\Nihansa\Desktop\assigment1\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\WinFormsApp4.Form7.resources

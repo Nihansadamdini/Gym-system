@@ -43,7 +43,7 @@
             // 
             // panel1
             // 
-            panel1.BackColor = Color.Silver;
+            panel1.BackColor = Color.PeachPuff;
             panel1.Controls.Add(txtName);
             panel1.Controls.Add(label2);
             panel1.Controls.Add(label4);
@@ -150,8 +150,10 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(881, 537);
             Controls.Add(panel1);
+            FormBorderStyle = FormBorderStyle.None;
             Name = "Form5";
             Text = "Form5";
+            Load += Form5_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ResumeLayout(false);

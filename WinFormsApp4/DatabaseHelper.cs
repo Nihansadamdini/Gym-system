@@ -6,7 +6,7 @@ public static class DatabaseHelper
 {
     private static string connectionString = "Data Source=GymDatabase.db";
 
-    // Connection එක ලබාගැනීමට අවශ්‍ය පොදු ක්‍රමය
+    // Set Connections
     public static SqliteConnection GetConnection()
     {
         return new SqliteConnection(connectionString);
@@ -19,7 +19,7 @@ public static class DatabaseHelper
             connection.Open();
             var command = connection.CreateCommand();
 
-            // වැදගත්: මෙහි Table නම සහ Column Names පසුව පාවිච්චි කරන ඒවාට සමාන විය යුතුයි
+            // 
             command.CommandText = @"
                 CREATE TABLE IF NOT EXISTS Users (
                     Id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -92,7 +92,7 @@ public static class DatabaseHelper
                 connection.Open();
                 var command = connection.CreateCommand();
 
-                // Column names හරියටම පරීක්ෂා කරන්න
+                // 
                 command.CommandText = @"
                     INSERT INTO SalaryReceipt (Name, Role, WorkingDays, PerDaySalary, TotalSalary, PaidDate) 
                     VALUES ($name, $role, $days, $perDay, $total, $date)";

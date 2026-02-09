@@ -19,11 +19,22 @@ namespace WinFormsApp4
 
         private void panel1_Paint(object sender, PaintEventArgs e)
         {
-
+            LoadMembers();
         }
 
         private void Form4_Load(object sender, EventArgs e)
         {
+            LoadMembers();
+        }
+
+        private void LoadMembers()
+        {
+            dataGridView1.DataSource = DatabaseHelper.GetMembers();
+
+            // Make Grid READ ONLY
+            dataGridView1.ReadOnly = true;
+            dataGridView1.AllowUserToAddRows = false;
+            dataGridView1.AllowUserToDeleteRows = false;
 
         }
 
@@ -41,7 +52,12 @@ namespace WinFormsApp4
 
         private void button2_Click(object sender, EventArgs e)
         {
-            
+
+        }
+
+        private void btnRefresh_Click(object sender, EventArgs e)
+        {
+            LoadMembers();
         }
     }
 }
